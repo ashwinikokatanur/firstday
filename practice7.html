@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=  , initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+header{
+    text-align: center;
+    background-color: aqua;
+    padding: 20px;
+    color: white;
+}
+header p{
+    color: black;
+}
+nav{
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+} 
+.main{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 50px;
+    margin: 20px;
+
+}
+.section{
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 40px;
+}
+img{
+    padding: 30px;
+   box-shadow: 10px 10px 7px gray;
+   border-radius: 30px;
+}
+.section h3{
+    font-size: 25px;
+    font-style: italic;
+}
+.section p{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+@media(mim-width:600px){
+    .main{
+        grid-template-columns: 1fr 1fr;
+    } 
+    
+    
+}
+@media(mim-width:900px){
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    
+}
+
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>welcome to css class</h1>
+        <p>we have completed responsive design using for mobile,tab and desktop</p>
+    </header>
+    <nav>
+        <a href="">home ❤️</a>
+         <a href="">about😍</a>
+          <a href="">services😊</a>
+           <a href="">contact✨</a>
+            
+    </nav>
+    <main>
+        <div class="container">
+            <div class="section">
+                <img src="https://picsum.photos/200/300?grayscale" alt="">
+                <h3>mountain</h3>
+                <p>Get the same random image every time based on a seed, by adding  to the start of the url.</p>
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/200/300?grayscale" alt="">
+                <h3>Grayscale</h3>
+                <p>Get a grayscale image by appending ?grayscale to the end of the url.</p>
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/id/237/200/300" alt="">
+                <h3>Specific Image</h3>
+                <p>Get a specific image by adding /id/{image} to the start of the url.</p>
+               
+            </div>
+
+
+        </div>
+    </main>
+    
+
+    <footer>
+<p>bca 1 year 2nd semester students @copy right.address KLE campus mudhol road</p>
+    </footer>
+   
+   
+</body>
+</html>
