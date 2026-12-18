@@ -1,0 +1,6 @@
+alert("KLE Campus🏦")
+console.log("✨😊😍❤️😍")
+console.log("100")
+console.warn("please check your messege")
+console.error("something went wrong")
+console.log("hello world")
